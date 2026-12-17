@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bloom — студия красоты</title>
+  <meta name="description" content="Bloom — студия красоты: стрижки, окрашивание, маникюр, уход за лицом. Онлайн-запись за минуту.">
+  <meta name="theme-color" content="#c2587a">
+  <meta property="og:title" content="Bloom — студия красоты">
+  <meta property="og:description" content="Стрижки, окрашивание, маникюр и уход за лицом. Онлайн-запись за минуту.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#top" class="logo">bloom<span>.</span></a>
+      <nav class="nav" id="nav">
+        <a href="#services">Услуги</a>
+        <a href="#team">Мастера</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#booking">Запись</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+      <a href="#booking" class="btn btn--small header__cta">Записаться</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="hero__eyebrow">Студия красоты в центре города</p>
+          <h1>Красота, которая <em>расцветает</em> вместе с вами</h1>
+          <p class="hero__lead">Стрижки, окрашивание, маникюр и уход за лицом. Только сертифицированные мастера и профессиональная косметика.</p>
+          <div class="hero__actions">
+            <a href="#booking" class="btn">Записаться онлайн</a>
+            <a href="#services" class="btn btn--ghost">Смотреть цены</a>
+          </div>
+          <ul class="hero__stats">
+            <li><strong>8 лет</strong> работаем</li>
+            <li><strong>12 000+</strong> клиентов</li>
+            <li><strong>4.9 ★</strong> средняя оценка</li>
+          </ul>
+        </div>
+        <div class="hero__visual" aria-hidden="true">
+          <div class="blob blob--1"></div>
+          <div class="blob blob--2"></div>
+          <div class="hero__card">
+            <span class="hero__card-icon">✿</span>
+            <p>Первый визит<br><strong>−15%</strong></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section__head">
+          <h2>Услуги и цены</h2>
+          <p>Цены указаны за базовую услугу. Точную стоимость мастер назовёт на консультации.</p>
+        </div>
+        <div class="tabs" id="service-tabs" role="tablist"></div>
+        <div class="services" id="services-list"></div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="team">
+      <div class="container">
+        <div class="section__head">
+          <h2>Наши мастера</h2>
+          <p>Каждый мастер регулярно проходит обучение и повышает квалификацию.</p>
+        </div>
+        <div class="team">
+          <article class="master">
+            <div class="master__avatar" style="--g1:#f6c9d6;--g2:#e98fae">АК</div>
+            <h3>Алина Ким</h3>
+            <p class="master__role">Топ-стилист, колорист</p>
+            <p class="master__exp">Стаж 9 лет</p>
+          </article>
+          <article class="master">
+            <div class="master__avatar" style="--g1:#fde2cf;--g2:#f5b99a">ДС</div>
+            <h3>Дана Сейтова</h3>
+            <p class="master__role">Мастер ногтевого сервиса</p>
+            <p class="master__exp">Стаж 6 лет</p>
+          </article>
+          <article class="master">
+            <div class="master__avatar" style="--g1:#d9e7d4;--g2:#9cc49a">МО</div>
+            <h3>Мария Орлова</h3>
+            <p class="master__role">Косметолог-эстетист</p>
+            <p class="master__exp">Стаж 11 лет</p>
+          </article>
+          <article class="master">
+            <div class="master__avatar" style="--g1:#dcd7f2;--g2:#a99be0">ТН</div>
+            <h3>Тимур Нуров</h3>
+            <p class="master__role">Барбер, мужские стрижки</p>
+            <p class="master__exp">Стаж 5 лет</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section__head">
+          <h2>Отзывы клиентов</h2>
+          <p>Примеры отзывов — замените на реальные отзывы ваших клиентов.</p>
+        </div>
+        <div class="slider" id="reviews-slider">
+          <div class="slider__track"></div>
+          <div class="slider__controls">
+            <button class="slider__btn" data-dir="-1" aria-label="Предыдущий отзыв">←</button>
+            <div class="slider__dots"></div>
+            <button class="slider__btn" data-dir="1" aria-label="Следующий отзыв">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="booking">
+      <div class="container booking">
+        <div class="booking__info">
+          <h2>Онлайн-запись</h2>
+          <p>Оставьте заявку — администратор перезвонит в течение 15 минут и подтвердит время.</p>
+          <ul class="booking__list">
+            <li>Бесплатная отмена за 3 часа</li>
+            <li>Скидка 15% на первый визит</li>
+            <li>Оплата картой или наличными</li>
+          </ul>
+        </div>
+
+        <form class="form" id="booking-form" novalidate>
+          <div class="form__row">
+            <label class="field">
+              <span>Имя</span>
+              <input type="text" name="name" autocomplete="name" placeholder="Как к вам обращаться" required>
+              <small class="field__error"></small>
+            </label>
+            <label class="field">
+              <span>Телефон</span>
+              <input type="tel" name="phone" autocomplete="tel" placeholder="+7 (___) ___-__-__" required>
+              <small class="field__error"></small>
+            </label>
+          </div>
+
+          <label class="field">
+            <span>Услуга</span>
+            <select name="service" required>
+              <option value="">Выберите услугу</option>
+            </select>
+            <small class="field__error"></small>
+          </label>
+
+          <div class="form__row">
+            <label class="field">
+              <span>Дата</span>
+              <input type="date" name="date" required>
+              <small class="field__error"></small>
+            </label>
+            <label class="field">
+              <span>Время</span>
+              <select name="time" required>
+                <option value="">—</option>
+              </select>
+              <small class="field__error"></small>
+            </label>
+          </div>
+
+          <label class="field">
+            <span>Комментарий <em>(необязательно)</em></span>
+            <textarea name="comment" rows="3" placeholder="Например, к какому мастеру хотите записаться"></textarea>
+          </label>
+
+          <label class="checkbox">
+            <input type="checkbox" name="agree" required>
+            <span>Согласна(-ен) на обработку персональных данных</span>
+          </label>
+          <small class="field__error" data-for="agree"></small>
+
+          <button type="submit" class="btn form__submit">Записаться</button>
+          <div class="form__success" id="booking-success" hidden></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <a href="#top" class="logo">bloom<span>.</span></a>
+        <p class="footer__muted">Студия красоты. Ежедневно 9:00–21:00</p>
+      </div>
+      <div>
+        <p>ул. Цветочная, 12</p>
+        <p><a href="tel:+70000000000">+7 (000) 000-00-00</a></p>
+      </div>
+      <p class="footer__muted">© <span id="year">2026</span> Bloom</p>
+    </div>
+  </footer>
+
+  <script src="js/services.js"></script>
+  <script src="js/booking.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/reviews.js"></script>
+</body>
+</html>
